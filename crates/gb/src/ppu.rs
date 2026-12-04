@@ -71,6 +71,7 @@ pub mod obj;
 pub mod palette;
 pub mod tile;
 pub mod window;
+pub mod compressed_tile;
 
 use core::marker::PhantomData;
 
